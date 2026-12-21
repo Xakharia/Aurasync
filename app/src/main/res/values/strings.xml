@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">AuraSync</string>
+    <string name="notification_listener_label">AuraSync Now Playing Bridge</string>
+    <string name="nav_playing">Playing</string>
+    <string name="nav_mixer">Mixer</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_sync">Sync</string>
+    <string name="mode_wifi_mesh">Wi-Fi Mesh</string>
+    <string name="mode_shizuku_bt">Shizuku + BT</string>
+    <string name="sync_mode_auto">Auto</string>
+    <string name="sync_mode_manual">Manual</string>
+    <string name="role_host">Host</string>
+    <string name="role_receiver">Receiver</string>
+    <string name="group_volume">Group Volume</string>
+    <string name="drift_check_title">10-Min Sync Guard</string>
+    <string name="drift_check_now">Check Now</string>
+    <string name="grant_notification_access">Enable Now Playing Access</string>
+    <string name="grant_mic_access">Allow Microphone for Acoustic Sync</string>
+    <string name="grant_bt_access">Allow Bluetooth Access</string>
+    <string name="grant_shizuku_access">Authorize Shizuku</string>
+    <string name="pick_local_audio">Pick Audio File</string>
+    <string name="reference_loop">Reference Loop</string>
+    <string name="a2dp_delay_locked">Locked (A2DP)</string>
+    <string name="no_external_track">No external music detected</string>
+    <string name="cd_app_logo">AuraSync emblem</string>
+    <string name="cd_album_art">Now playing album artwork</string>
+    <string name="cd_open_menu">Open control menu</string>
+    <string name="cd_play_pause">Play or pause playback</string>
+    <string name="cd_prev_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_mute_toggle">Toggle mute</string>
+    <string name="cd_ping_speaker">Send acoustic ping to speaker</string>
+    <string name="cd_close">Close</string>
+</resources>

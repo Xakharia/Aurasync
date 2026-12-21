@@ -1,0 +1,6 @@
+{
+  "name": "AuraSync",
+  "description": "Multi-speaker Wi-Fi sync mixer and Shizuku Bluetooth/Auracast controller with glassmorphism UI, live Now Playing detection, and periodic acoustic drift calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
